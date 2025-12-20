@@ -1,7 +1,5 @@
-# Genetic Algorithms Lab – AI Labs 1
+# Genetic Algorithms
 
-**Author:** [Eden]  
-**Course:** Artificial Intelligence Lab 1 
  
 
 ## Project Overview
