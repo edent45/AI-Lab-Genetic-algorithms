@@ -1,4 +1,4 @@
-# Genetic Algorithms Lab – AI Labs 1, University of Haifa
+# Genetic Algorithms Lab – AI Labs 1
 
 **Author:** [Eden]  
 **Course:** Artificial Intelligence Lab 1 
