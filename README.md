@@ -2,7 +2,7 @@
 
 **Author:** [Eden]  
 **Course:** Artificial Intelligence Lab 1 
-**Instructor:** Shay Boshinsky  
+ 
 
 ## Project Overview
 This repository contains the implementation and analysis of **Genetic Algorithms (GA)** applied to several problem domains as part of the AI Lab 1 course. The primary goal was to extend a simple GA example introduced in lectures to include advanced metrics, operators, heuristics, and additional problem instances.
